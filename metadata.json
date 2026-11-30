@@ -1,0 +1,6 @@
+{
+  "name": "Rumie Music Marketing Lab",
+  "description": "Certificación en Marketing Musical y Desarrollo Artístico — Plataforma ejecutiva interactiva con 9 capítulos certificables, 90 evaluaciones, simuladores legales y financieros, y Marketing & Legal Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

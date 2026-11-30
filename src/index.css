@@ -1,0 +1,101 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    overflow-x: clip;
+    background-color: #090a0d;
+    color: #f8fafc;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .font-mono-tabular {
+    font-family: 'JetBrains Mono', monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .font-certificate {
+    font-family: 'Montserrat', sans-serif;
+  }
+}
+
+/* Custom subtle executive scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #090a0d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #202637;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #334155;
+}
+
+/* Range input executive styling using single official orange #F25100 */
+input[type='range'].rumie-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  background: #202637;
+  height: 6px;
+  border-radius: 999px;
+  outline: none;
+}
+
+input[type='range'].rumie-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #F25100;
+  cursor: pointer;
+  border: 2px solid #f8fafc;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+input[type='range'].rumie-slider::-webkit-slider-thumb:hover {
+  background: #ff6214;
+  transform: scale(1.08);
+}
+
+input[type='range'].rumie-slider::-moz-range-thumb {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #F25100;
+  cursor: pointer;
+  border: 2px solid #f8fafc;
+}
+
+/* Print stylesheet: hides dark app UI and prints crisp white institutional documents */
+@media print {
+  @page {
+    margin: 12mm;
+    size: auto;
+  }
+
+  html,
+  body,
+  #root {
+    background-color: #ffffff !important;
+    color: #0f172a !important;
+    overflow: visible !important;
+    height: auto !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+}
